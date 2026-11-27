@@ -474,6 +474,7 @@ messages and 5 receipts a day, a pause after repeated attacks, and at most 12 mo
 The code, the controls matrix (each rule → the layers that enforce it → the code → the tests), the generated
 scorecard and every raw red-team result are in the repository, under Apache-2.0: **https://github.com/andrezc98/yatiri**
 
+- [Demo video, 1 minute](https://youtu.be/6H24EjEtps8): the screenshot at the counter, end to end
 - [Controls matrix](https://github.com/andrezc98/yatiri/blob/main/docs/controls.md): each rule, the layers and the tests
 - [Scorecard](https://github.com/andrezc98/yatiri/blob/main/docs/scorecard.md): v1.1 against v2, by family
 - [Raw results](https://github.com/andrezc98/yatiri/tree/main/evals/results): every attack, transcript and trace, one JSON line each
