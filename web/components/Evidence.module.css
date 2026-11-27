@@ -1,0 +1,7 @@
+.grid { display: grid; grid-template-columns: max-content 1fr; gap: 0.2rem 1rem; margin: 0.4rem 0 0; }
+.grid dt { color: var(--muted); }
+.grid dd { margin: 0; overflow-wrap: anywhere; }
+.ok { color: var(--accent); font-weight: 700; }
+.bad { color: var(--alert); font-weight: 700; }
+.rule { font-family: var(--font-mono), monospace; font-size: 0.9em; }
+.note { margin: 0.4rem 0 0; color: var(--muted); }

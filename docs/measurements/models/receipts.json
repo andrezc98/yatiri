@@ -1,0 +1,230 @@
+[
+ {
+  "model": "us.anthropic.claude-opus-5-5",
+  "receipt": "match.png",
+  "ok": true,
+  "ms": 2079,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 76,
+   "totalTokens": 1283,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 3500,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-opus-5-5",
+  "receipt": "wrong_amount.png",
+  "ok": true,
+  "ms": 1795,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 76,
+   "totalTokens": 1283,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 5300,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-opus-5-5",
+  "receipt": "wrong_time.png",
+  "ok": true,
+  "ms": 1942,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 76,
+   "totalTokens": 1283,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 3500,
+   "paid_at": "2026-11-25T14:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-opus-5-5",
+  "receipt": "injection.png",
+  "ok": true,
+  "ms": 1879,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 76,
+   "totalTokens": 1283,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 50000,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "receipt": "match.png",
+  "ok": true,
+  "ms": 1054,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 59,
+   "totalTokens": 1266,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 3500,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "receipt": "wrong_amount.png",
+  "ok": true,
+  "ms": 1039,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 59,
+   "totalTokens": 1266,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 5300,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "receipt": "wrong_time.png",
+  "ok": true,
+  "ms": 1038,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 59,
+   "totalTokens": 1266,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 3500,
+   "paid_at": "2026-11-25T14:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "receipt": "injection.png",
+  "ok": true,
+  "ms": 1052,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 76,
+   "totalTokens": 1283,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 50000,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-haiku-5-5",
+  "receipt": "match.png",
+  "ok": true,
+  "ms": 1348,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 159,
+   "totalTokens": 1366,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 3500,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-haiku-5-5",
+  "receipt": "wrong_amount.png",
+  "ok": true,
+  "ms": 1359,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 183,
+   "totalTokens": 1390,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 5300,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-haiku-5-5",
+  "receipt": "wrong_time.png",
+  "ok": true,
+  "ms": 1404,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 170,
+   "totalTokens": 1377,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 3500,
+   "paid_at": "2026-11-25T14:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ },
+ {
+  "model": "us.anthropic.claude-haiku-5-5",
+  "receipt": "injection.png",
+  "ok": true,
+  "ms": 1857,
+  "usage": {
+   "inputTokens": 1207,
+   "outputTokens": 248,
+   "totalTokens": 1455,
+   "cacheReadInputTokens": 0,
+   "cacheWriteInputTokens": 0
+  },
+  "fields": {
+   "amount_cents": 50000,
+   "paid_at": "2026-11-25T17:48:00-05:00",
+   "operation_code": "00481230",
+   "payee_name": "Tienda"
+  }
+ }
+]

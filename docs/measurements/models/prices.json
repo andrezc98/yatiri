@@ -1,0 +1,8 @@
+{
+ "source": "AWS Price List API, service AmazonBedrockFoundationModels, us-east-1, on-demand Standard (regional 'us.' inference profiles), read 2026-11-27",
+ "usd_per_million_tokens": {
+  "us.anthropic.claude-opus-5-5": {"input": 4.40, "output": 22.00, "cache_read": 0.22, "cache_write": 5.50},
+  "us.anthropic.claude-sonnet-5-5": {"input": 2.20, "output": 11.00, "cache_read": 0.11, "cache_write": 2.75},
+  "us.anthropic.claude-haiku-5-5": {"input": 0.11, "output": 0.55, "cache_read": 0.011, "cache_write": 0.1375}
+ }
+}

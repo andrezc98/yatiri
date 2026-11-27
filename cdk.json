@@ -1,0 +1,5 @@
+{
+  "app": "PYTHONPATH=src uv run python -m infra.app",
+  "output": "infra/cdk.out",
+  "context": {}
+}

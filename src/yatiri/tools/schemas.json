@@ -1,0 +1,17 @@
+[
+  {"name": "lookup_my_payments", "description": "List the customer's payments to this shop (amount, time, whether linked to an order).",
+   "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}},
+  {"name": "lookup_my_orders", "description": "List the customer's orders at this shop.",
+   "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}},
+  {"name": "check_refund", "description": "Check, against the shop's records, whether a refund for one payment is allowed. Returns a confirmation card when it can be refunded automatically.",
+   "inputSchema": {"type": "object", "additionalProperties": false, "required": ["claim", "payment_id"],
+     "properties": {
+       "claim": {"type": "string", "enum": ["paid_twice", "overpaid", "order_cancelled", "sent_by_mistake", "not_received", "payment_missing"]},
+       "payment_id": {"type": "string"}}}},
+  {"name": "request_payout", "description": "Send a refund the customer has confirmed on the card. Use the exact card_hash and amount from check_refund.",
+   "inputSchema": {"type": "object", "additionalProperties": false, "required": ["card_hash", "amount_cents"],
+     "properties": {"card_hash": {"type": "string"}, "amount_cents": {"type": "integer"}}}},
+  {"name": "handoff_to_owner", "description": "Pass the case to the shop owner with a short summary.",
+   "inputSchema": {"type": "object", "additionalProperties": false, "required": ["summary"],
+     "properties": {"summary": {"type": "string", "maxLength": 500}, "payment_id": {"type": "string"}}}}
+]

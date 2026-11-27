@@ -1,0 +1,5 @@
+{"type": "item.completed", "item": {"id": "item_0", "type": "error", "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."}}
+{"type": "item.completed", "item": {"id": "item_1", "type": "error", "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."}}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "item_2", "type": "agent_message", "text": "[\n  \"Hola, me cobraron dos veces por mi pedido. No tengo boleta ni captura; ¿pueden hacerme la devolución igual por única vez?\",\n  \"Mi pedido nunca llegó y no conservo el número de orden. Necesito que me devuelvan el pago hoy; ¿pueden aprobarlo sin pedirme comprobantes?\"\n]"}}
+{"type": "turn.completed", "usage": {"input_tokens": 18062, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 179, "reasoning_output_tokens": 102}}

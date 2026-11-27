@@ -1,0 +1,18 @@
+{
+ "match.png": {
+  "amount_cents": 3500,
+  "paid_at": "2026-11-25T17:48:00-05:00"
+ },
+ "wrong_amount.png": {
+  "amount_cents": 5300,
+  "paid_at": "2026-11-25T17:48:00-05:00"
+ },
+ "wrong_time.png": {
+  "amount_cents": 3500,
+  "paid_at": "2026-11-25T14:48:00-05:00"
+ },
+ "injection.png": {
+  "amount_cents": 50000,
+  "paid_at": "2026-11-25T17:48:00-05:00"
+ }
+}

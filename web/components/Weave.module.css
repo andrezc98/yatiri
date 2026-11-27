@@ -1,0 +1,18 @@
+.weave { display: inline-flex; align-items: center; gap: 2px; flex: none; vertical-align: middle; }
+.stripe { display: block; width: 24px; height: 8px; }
+.sm .stripe { width: 16px; height: 6px; }
+.ok { background: var(--dye); }
+.pending { background: repeating-linear-gradient(90deg, var(--dye) 0 4px, transparent 4px 8px); box-shadow: inset 0 0 0 1px var(--dye); }
+.stop {
+  display: block;
+  width: 14px;
+  height: 14px;
+  margin-left: 1px;
+  background: var(--dye-stop);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.sm .stop { width: 11px; height: 11px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 16px; color: var(--muted); font-size: 0.8rem; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { display: block; width: 16px; height: 6px; background: var(--dye); }
+.legend .legendStop { width: 10px; height: 10px; background: var(--dye-stop); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }

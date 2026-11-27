@@ -1,0 +1,16 @@
+.superpowers/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+cdk.out/
+node_modules/
+.env
+.env.*
+!.env.example
+spike/state.json
+spike/results/
+infra/cdk.out/
+infra/outputs*.json
+.DS_Store

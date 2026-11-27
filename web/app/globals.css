@@ -1,0 +1,77 @@
+:root {
+  /* Andean folk-textile palette: a black-wool shell, natural white cloth, and one dye per layer. */
+  --wool: #19172e;
+  --wool-ink: #e9e7f2;
+  --bg: #e9ebee;
+  --ink: #1b1a24;
+  --paper: #ffffff;
+  --muted: #5a5866;
+  --line: #d3d5db;
+  --accent: #2e6b30;
+  --accent-soft: #e3efe1;
+  --alert: #b0102b;
+  --alert-soft: #fbe4e7;
+  --link: #3a3591; /* añil indigo: not a layer dye */
+  --dye-filtro: #00838f;
+  --dye-modelo: #6a2c91;
+  --dye-control: #e0701c;
+  --dye-cedar: #7a4a24; /* nogal (walnut), a natural dye; magenta belongs to Bodega Rosa */
+  --dye-reglas: #2e7d32;
+  --dye-caso: #f2b705;
+  --dye-pagos: #1f4e9e;
+  --dye-herramienta: #8a8794;
+  --dye-stop: #c8102e;
+  --dye-recibo: #8d7b68; /* undyed alpaca brown: the receipt check */
+  --top: 64px;
+  --shop: var(--wool);
+  --shop-deep: var(--wool);
+  --step: 1.25;
+  --s0: 1rem;
+  --s1: calc(var(--s0) * var(--step));
+  --s2: calc(var(--s1) * var(--step));
+  --s3: calc(var(--s2) * var(--step));
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: var(--s0);
+  line-height: 1.5;
+}
+h1, h2, h3 { line-height: 1.15; margin: 0; }
+h1 { font-size: var(--s3); letter-spacing: -0.01em; }
+h2 { font-size: var(--s1); }
+a { color: var(--link); text-underline-offset: 0.18em; }
+::selection { background: #ec8fb8; color: var(--ink); }
+html { caret-color: var(--ink); scrollbar-color: #b9bcc4 transparent; }
+.top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 24px; height: var(--top); padding: 0 24px 8px; background: var(--wool); color: var(--wool-ink); }
+/* the selvedge: the cloth's woven edge, one warp of every dye in order */
+.top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: repeating-linear-gradient(90deg, #c2185b 0 18px, #f4f1ea 18px 20px, #ec8fb8 20px 26px, #f4f1ea 26px 28px, #5f6f12 28px 40px, #f4f1ea 40px 42px, #ec8fb8 42px 48px, #f4f1ea 48px 50px, #c2185b 50px 68px, #2b1d3f 68px 72px); } /* shop colours and natural white only: the layer dyes stay a code */
+[data-shop="bodega-rosa"] { --shop: #c2185b; --shop-deep: #8e1046; --shop-soft: #fbe3ee; }
+[data-shop="sabor-online"] { --shop: #5f6f12; --shop-deep: #3f4a08; --shop-soft: #eef1dc; } /* chilca olive */
+.top a { color: var(--wool-ink); text-decoration: none; }
+.top .brand { font-weight: 700; font-size: 1.1rem; letter-spacing: 0.01em; color: #fff; }
+.top nav { display: flex; gap: 4px; }
+.top nav a { padding: 6px 12px; border-radius: 6px; font-size: 0.92rem; }
+.top nav a:hover { background: rgb(255 255 255 / 0.1); color: #fff; }
+.top :focus-visible { outline-color: #f4f1ea; }
+.top .note { margin-left: auto; font-size: 0.8rem; color: #a9a6bd; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.muted { color: var(--muted); }
+code { font-family: var(--font-mono), monospace; font-size: 0.88em; background: rgb(25 23 46 / 0.06); padding: 0 0.25em; border-radius: 3px; overflow-wrap: anywhere; }
+.page { max-width: 72rem; margin: 0 auto; padding: var(--s2) 16px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media (max-width: 52rem) {
+  .top { gap: 12px; padding: 0 16px; }
+  .top .note { display: none; }
+  .top nav { overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+  .top nav a { padding: 6px 8px; font-size: 0.85rem; }
+}
