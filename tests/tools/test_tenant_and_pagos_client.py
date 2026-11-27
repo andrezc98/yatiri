@@ -22,6 +22,7 @@ def test_tenant_ledger_assumes_role_tagged_with_shop(monkeypatch):
 
     monkeypatch.setenv("TENANT_ROLE_ARN", "arn:aws:iam::123456789012:role/yatiri-tenant")
     monkeypatch.setenv("LEDGER_TABLE", "yatiri-ledger")
+    monkeypatch.setenv("AWS_DEFAULT_REGION", "us-east-1")  # Lambda sets AWS_REGION; CI has none
     monkeypatch.setattr(tenant, "_sts", lambda: FakeSTS())
     tenant._cache.clear()
     tenant.tenant_ledger("bodega-rosa")
